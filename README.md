@@ -5,7 +5,7 @@
 ## Description
 Welcome to my cs50p project,
 a Pokémon Card Collection Tracker called `Pokepython!`
-  `Pokepython` is a mainly terminal-runed Python application that lets
+  `Pokepython` is a terminal-based Python application that lets
 you 1)record the cards you own, 2)how much you paid for them, and 3)how their value compares to the current market price.
 
 ## Context
